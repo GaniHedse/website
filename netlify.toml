@@ -1,0 +1,12 @@
+# Next.js runtime on Netlify. Update NEXT_PUBLIC_SITE_URL to the live site URL
+# after the first deploy so canonical and Open Graph links stay accurate.
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+  NEXT_TELEMETRY_DISABLED = "1"
+  NEXT_PUBLIC_SITE_URL = "https://jayabharath.netlify.app"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

@@ -1,0 +1,466 @@
+export const restaurant = {
+  name: "Jaya Bharath Big B Veg & Non-Veg Restaurant",
+  shortName: "Jaya Bharath Big B",
+  city: "Mangalore",
+  region: "Karnataka",
+  country: "India",
+  phone: "07947416072",
+  phoneDisplay: "079474 16072",
+  phoneTel: "+917947416072",
+  cuisine: ["Mangalorean", "South Indian", "North Indian", "Indo-Chinese"],
+};
+
+export const categories = [
+  "Biriyanis",
+  "Meals",
+  "Fish",
+  "Fried Rice",
+  "Noodles",
+  "Starters",
+  "Kebab",
+  "Main Course",
+];
+
+export const categoryNotes = {
+  Biriyanis: "Dum-cooked rice sealed with coastal masala.",
+  Meals: "Banana-leaf plates with sambar, palya, and rice.",
+  Fish: "Tawa fry, ghee roast, and Mangalorean curry.",
+  "Fried Rice": "Wok-tossed rice, veg and non-veg.",
+  Noodles: "Hakka and Schezwan noodles, made to order.",
+  Starters: "Crisp plates to open the meal.",
+  Kebab: "Charred kebabs with mint and onion.",
+  "Main Course": "Gravies meant for neer dosa, rice, or rumali.",
+};
+
+const photos = {
+  biryani:
+    "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1400&q=80",
+  biryaniVeg:
+    "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=1400&q=80",
+  biryaniPlate:
+    "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?auto=format&fit=crop&w=1400&q=80",
+  thali:
+    "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1400&q=80",
+  thaliOverhead:
+    "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?auto=format&fit=crop&w=1400&q=80",
+  dosa:
+    "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1400&q=80",
+  fish:
+    "https://images.unsplash.com/photo-1535140728325-a4d3707eee61?auto=format&fit=crop&w=1400&q=80",
+  salmon:
+    "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1400&q=80",
+  prawns:
+    "https://images.unsplash.com/photo-1559737558-2f5a35f4523b?auto=format&fit=crop&w=1400&q=80",
+  friedRice:
+    "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1400&q=80",
+  riceBowl:
+    "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=80",
+  noodles:
+    "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?auto=format&fit=crop&w=1400&q=80",
+  noodlesBowl:
+    "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1400&q=80",
+  chicken65:
+    "https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&w=1400&q=80",
+  snacks:
+    "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1400&q=80",
+  paneer:
+    "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1400&q=80",
+  kebab:
+    "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=1400&q=80",
+  grill:
+    "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=80",
+  butterChicken:
+    "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1400&q=80",
+  curry:
+    "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=1400&q=80",
+  dal:
+    "https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1400&q=80",
+  skillet:
+    "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?auto=format&fit=crop&w=1400&q=80",
+  hero:
+    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=80",
+};
+
+export const heroImage = photos.hero;
+
+export const menuItems = [
+  {
+    id: "chicken-dum-biriyani",
+    name: "Chicken Dum Biriyani",
+    price: 220,
+    description:
+      "Seeraga samba rice slow-dummed with masala chicken, fried onion, and mint.",
+    image: photos.biryani,
+    type: "nonveg",
+    category: "Biriyanis",
+    famous: true,
+  },
+  {
+    id: "mutton-dum-biriyani",
+    name: "Mutton Dum Biriyani",
+    price: 320,
+    description:
+      "Tender mutton layered with ghee rice, whole spices, and saffron.",
+    image: photos.biryaniPlate,
+    type: "nonveg",
+    category: "Biriyanis",
+  },
+  {
+    id: "fish-biriyani",
+    name: "Fish Biriyani",
+    price: 260,
+    description:
+      "Coastal fish steaks folded into spiced rice with curry leaves.",
+    image: photos.salmon,
+    type: "nonveg",
+    category: "Biriyanis",
+  },
+  {
+    id: "prawn-biriyani",
+    name: "Prawn Biriyani",
+    price: 280,
+    description: "Juicy prawns and dum rice finished with fried onion.",
+    image: photos.prawns,
+    type: "nonveg",
+    category: "Biriyanis",
+  },
+  {
+    id: "egg-biriyani",
+    name: "Egg Biriyani",
+    price: 170,
+    description: "Boiled eggs in a peppery masala, packed with dum rice.",
+    image: photos.riceBowl,
+    type: "nonveg",
+    category: "Biriyanis",
+  },
+  {
+    id: "veg-dum-biriyani",
+    name: "Veg Dum Biriyani",
+    price: 180,
+    description:
+      "Carrot, beans, and paneer layered with saffron rice and mint.",
+    image: photos.biryaniVeg,
+    type: "veg",
+    category: "Biriyanis",
+  },
+  {
+    id: "banana-leaf-veg-meals",
+    name: "Banana Leaf Veg Meals",
+    price: 140,
+    description:
+      "Rice, sambar, rasam, palya, pickle, and payasam on a banana leaf.",
+    image: photos.thali,
+    type: "veg",
+    category: "Meals",
+    famous: true,
+  },
+  {
+    id: "fish-meals",
+    name: "Fish Meals",
+    price: 200,
+    description: "Steamed rice with fish curry, fry, and coastal sides.",
+    image: photos.fish,
+    type: "nonveg",
+    category: "Meals",
+  },
+  {
+    id: "chicken-meals",
+    name: "Chicken Meals",
+    price: 190,
+    description: "Rice, chicken curry, a dry fry, and the usual leaf sides.",
+    image: photos.thaliOverhead,
+    type: "nonveg",
+    category: "Meals",
+  },
+  {
+    id: "special-nonveg-meals",
+    name: "Special Non-Veg Meals",
+    price: 240,
+    description: "A fuller plate with chicken, fish, and an extra fry.",
+    image: photos.curry,
+    type: "nonveg",
+    category: "Meals",
+  },
+  {
+    id: "anjal-tawa-fry",
+    name: "Anjal Tawa Fry",
+    price: 280,
+    description:
+      "King seer rubbed with Byadgi chilli and seared on a hot tawa.",
+    image: photos.fish,
+    type: "nonveg",
+    category: "Fish",
+    famous: true,
+  },
+  {
+    id: "fish-curry",
+    name: "Mangalorean Fish Curry",
+    price: 240,
+    description: "Coconut, tamarind, and chilli gravy with a fresh catch.",
+    image: photos.salmon,
+    type: "nonveg",
+    category: "Fish",
+  },
+  {
+    id: "bangude-fry",
+    name: "Bangude Fry",
+    price: 180,
+    description: "Mackerel marinated with ginger, chilli, and curry leaf.",
+    image: photos.grill,
+    type: "nonveg",
+    category: "Fish",
+  },
+  {
+    id: "kane-rava-fry",
+    name: "Kane Rava Fry",
+    price: 260,
+    description: "Ladyfish coated in rava and fried until the crust crackles.",
+    image: photos.fish,
+    type: "nonveg",
+    category: "Fish",
+  },
+  {
+    id: "prawn-ghee-roast",
+    name: "Prawn Ghee Roast",
+    price: 320,
+    description:
+      "Mangalorean ghee roast: prawns in a dark, tangy chilli masala.",
+    image: photos.prawns,
+    type: "nonveg",
+    category: "Fish",
+    famous: true,
+  },
+  {
+    id: "veg-fried-rice",
+    name: "Veg Fried Rice",
+    price: 150,
+    description: "Basmati tossed with beans, carrot, cabbage, and pepper.",
+    image: photos.friedRice,
+    type: "veg",
+    category: "Fried Rice",
+  },
+  {
+    id: "chicken-fried-rice",
+    name: "Chicken Fried Rice",
+    price: 180,
+    description: "Wok-seared rice with shredded chicken and spring onion.",
+    image: photos.riceBowl,
+    type: "nonveg",
+    category: "Fried Rice",
+  },
+  {
+    id: "egg-fried-rice",
+    name: "Egg Fried Rice",
+    price: 160,
+    description: "Fluffy rice scrambled with egg, soy, and green chilli.",
+    image: photos.friedRice,
+    type: "nonveg",
+    category: "Fried Rice",
+  },
+  {
+    id: "schezwan-fried-rice",
+    name: "Schezwan Fried Rice",
+    price: 190,
+    description: "Fiery Schezwan sauce, mixed vegetables, and fried garlic.",
+    image: photos.riceBowl,
+    type: "nonveg",
+    category: "Fried Rice",
+  },
+  {
+    id: "paneer-fried-rice",
+    name: "Paneer Fried Rice",
+    price: 180,
+    description: "Cubes of paneer and garden vegetables in pepper rice.",
+    image: photos.paneer,
+    type: "veg",
+    category: "Fried Rice",
+  },
+  {
+    id: "veg-hakka-noodles",
+    name: "Veg Hakka Noodles",
+    price: 150,
+    description: "Springy noodles with cabbage, capsicum, and soy.",
+    image: photos.noodles,
+    type: "veg",
+    category: "Noodles",
+  },
+  {
+    id: "chicken-hakka-noodles",
+    name: "Chicken Hakka Noodles",
+    price: 180,
+    description: "Hakka noodles tossed with chicken and burnt garlic.",
+    image: photos.noodlesBowl,
+    type: "nonveg",
+    category: "Noodles",
+  },
+  {
+    id: "schezwan-chicken-noodles",
+    name: "Schezwan Chicken Noodles",
+    price: 190,
+    description: "Hot Schezwan chilli chicken folded through hakka noodles.",
+    image: photos.noodles,
+    type: "nonveg",
+    category: "Noodles",
+  },
+  {
+    id: "egg-hakka-noodles",
+    name: "Egg Hakka Noodles",
+    price: 160,
+    description: "Egg ribbons, noodles, and a sharp hit of black pepper.",
+    image: photos.noodlesBowl,
+    type: "nonveg",
+    category: "Noodles",
+  },
+  {
+    id: "chicken-65",
+    name: "Chicken 65",
+    price: 210,
+    description:
+      "Crisp curry-leaf chicken with yoghurt, chilli, and fried garlic.",
+    image: photos.chicken65,
+    type: "nonveg",
+    category: "Starters",
+    famous: true,
+  },
+  {
+    id: "gobi-manchurian",
+    name: "Gobi Manchurian",
+    price: 170,
+    description: "Cauliflower fritters in a sticky ginger-garlic sauce.",
+    image: photos.snacks,
+    type: "veg",
+    category: "Starters",
+  },
+  {
+    id: "paneer-tikka",
+    name: "Paneer Tikka",
+    price: 220,
+    description: "Charred paneer with pepper, yoghurt, and mint.",
+    image: photos.paneer,
+    type: "veg",
+    category: "Starters",
+  },
+  {
+    id: "chicken-lollipop",
+    name: "Chicken Lollipop",
+    price: 230,
+    description: "Frenched wings fried crisp and tossed in hot garlic.",
+    image: photos.chicken65,
+    type: "nonveg",
+    category: "Starters",
+  },
+  {
+    id: "veg-spring-rolls",
+    name: "Veg Spring Rolls",
+    price: 160,
+    description: "Crisp rolls filled with spiced cabbage and carrot.",
+    image: photos.snacks,
+    type: "veg",
+    category: "Starters",
+  },
+  {
+    id: "fish-fingers",
+    name: "Fish Fingers",
+    price: 220,
+    description: "Crumb-fried fish strips with a lemon-pepper crust.",
+    image: photos.salmon,
+    type: "nonveg",
+    category: "Starters",
+  },
+  {
+    id: "chicken-seekh-kebab",
+    name: "Chicken Seekh Kebab",
+    price: 260,
+    description: "Minced chicken, green chilli, and kasuri methi on the grill.",
+    image: photos.kebab,
+    type: "nonveg",
+    category: "Kebab",
+  },
+  {
+    id: "hariyali-chicken-kebab",
+    name: "Hariyali Chicken Kebab",
+    price: 270,
+    description: "Chicken tikka marinated in coriander, mint, and chilli.",
+    image: photos.grill,
+    type: "nonveg",
+    category: "Kebab",
+  },
+  {
+    id: "paneer-tikka-kebab",
+    name: "Paneer Tikka Kebab",
+    price: 240,
+    description: "Paneer cubes in a tandoori marinade, served with onion.",
+    image: photos.paneer,
+    type: "veg",
+    category: "Kebab",
+  },
+  {
+    id: "mutton-shammi-kebab",
+    name: "Mutton Shammi Kebab",
+    price: 290,
+    description: "Soft mutton patties scented with roasted chana and spice.",
+    image: photos.kebab,
+    type: "nonveg",
+    category: "Kebab",
+  },
+  {
+    id: "kori-gassi",
+    name: "Kori Gassi",
+    price: 230,
+    description:
+      "Mangalorean chicken in a roasted coconut and Byadgi chilli gravy.",
+    image: photos.butterChicken,
+    type: "nonveg",
+    category: "Main Course",
+    famous: true,
+  },
+  {
+    id: "butter-chicken",
+    name: "Butter Chicken",
+    price: 250,
+    description: "Tandoori chicken in a silky tomato and butter gravy.",
+    image: photos.skillet,
+    type: "nonveg",
+    category: "Main Course",
+  },
+  {
+    id: "paneer-butter-masala",
+    name: "Paneer Butter Masala",
+    price: 220,
+    description: "Paneer in a cashew-tomato gravy with kasuri methi.",
+    image: photos.paneer,
+    type: "veg",
+    category: "Main Course",
+  },
+  {
+    id: "dal-tadka",
+    name: "Dal Tadka",
+    price: 150,
+    description: "Yellow dal tempered with ghee, garlic, and dried chilli.",
+    image: photos.dal,
+    type: "veg",
+    category: "Main Course",
+  },
+  {
+    id: "chicken-chettinad",
+    name: "Chicken Chettinad",
+    price: 250,
+    description: "Black-pepper chicken with roasted Chettinad spices.",
+    image: photos.curry,
+    type: "nonveg",
+    category: "Main Course",
+  },
+  {
+    id: "veg-kolhapuri",
+    name: "Veg Kolhapuri",
+    price: 190,
+    description: "Mixed vegetables in a hot, coconut-chilli Kolhapuri masala.",
+    image: photos.dosa,
+    type: "veg",
+    category: "Main Course",
+  },
+];
+
+export function getFamousItems() {
+  return menuItems.filter((item) => item.famous);
+}
